@@ -1,0 +1,15 @@
+[project]
+name = "hw2-topics-embeddings"
+version = "0.1.0"
+description = "TAD HW2: topic modelling (LDA) and word embeddings (GloVe semantic axis) on State of the Union paragraphs"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "scipy",
+    "matplotlib",
+    "jupyter",
+    "ipykernel",
+    "nbformat",
+]
